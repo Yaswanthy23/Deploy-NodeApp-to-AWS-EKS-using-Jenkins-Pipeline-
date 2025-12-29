@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
       - name: nodejs-app
-        image: "yaswanth032/nodejs-eks-app:latest"
+        image: "yaswanth032/task8:latest"
         ports:
           - containerPort: 3000
 ---
